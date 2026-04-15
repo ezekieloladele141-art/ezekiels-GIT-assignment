@@ -1,0 +1,6 @@
+.hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #e94560; /* A vibrant pink/red instead of blue */
+  text-align: left; /* Shift alignment to the left for a modern feel */
+  padding: 80px 40px;
+}

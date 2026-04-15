@@ -1,0 +1,26 @@
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; /* This centers it vertically on the whole screen */
+  text-align: center;
+  background-color: #121212;
+  color: white;
+}
+
+h1 {
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  color: #61dafb; /* React blue */
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
